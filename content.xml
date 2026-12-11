@@ -1,0 +1,1129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510014031X84XZ2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510014031QJDJF9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Sevilla, una ciudad llena de historia y cultura.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Descubre Sevilla</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Álvaro García Traverso</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Sevilla, una ciudad llena de historia y cultura.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796999013151</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>New page</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>New page</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>New page</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxi32mc-xv4s86sv3</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName>Historia de Sevilla</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Historia de Sevilla</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Historia de Sevilla</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxi32mc-xv4s86sv3</odePageId>
+      <odeBlockId>block-mwxi4he5-sgon5txvc</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxi32mc-xv4s86sv3</odePageId>
+          <odeBlockId>block-mwxi4he5-sgon5txvc</odeBlockId>
+          <odeIdeviceId>idevice-1795694470923-xcfmcfhl3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Historia de Sevilla<br />Sevilla es una ciudad con una historia de más de 2.000 años. A lo largo del tiempo ha sido habitada por diferentes pueblos y civilizaciones.</p>
+<p>Romanos: fundaron la ciudad de Hispalis y construyeron edificios y caminos.<br />Musulmanes: dejaron una gran huella en la ciudad, con monumentos y construcciones como la Giralda.<br />Cristianos: conquistaron Sevilla en 1248 y construyeron nuevas iglesias y edificios.<br />Edad Moderna: Sevilla se convirtió en una ciudad muy importante para el comercio con América.<br />Actualmente, Sevilla conserva muchos monumentos históricos que muestran su pasado y su importancia cultural.                                     </p>
+<p style="text-align: justify;"><img src="https://images.openai.com/static-rsc-4/-fC1ZYtSaoohQFu0nn8VsOKfaHELycmOnBTuUj9RBBPpp-r7PxcUFHjtXnNOiZKB_QdcFYiNZlNSNM4EW1XBlXk8JgW-yWqMyuTOn_6Mj_HjRiCaZB7yKq7Ypr6wEe4E5bBQEpUxqsahLg2zEj4HpFd15kNKE8r-meIwxlz0zAd21s4dzE0qOm128FtTRv-i?purpose=fullsize" width="198" height="210" alt="" />  <img src="https://images.openai.com/static-rsc-4/E7AMZudjHP82WesbfGUNQRrqhp4KAVmYjcDeRWOABMJphUqm179wSd-cGTObBKjSGjh66dU2p3WpiWze4q-rZ9v0FWOjsYS5Ih4XAqvym1iLel-gGa-d8yTlZsMgULejK4MlYX_TNxXWQLrBREeBZgdJ-Pp5ycXag9FAbVsBoRFAex9HUtixRc_RM8RqskzH?purpose=fullsize" width="365" height="155" alt="" style="vertical-align: bottom;" />       <img src="https://images.openai.com/static-rsc-4/pENrD8s7n_zo7RHdZa3oN1q3UzTwRXygospz9FZiVytlhyq2DrUbBXhIUQywN9dq_tsog5qz7Pc6vc3_eNhRzmRRoFl_kYCtb_zspz6QHV221Do-fFUQwzu08LIEMNZ39mRz-7AZWWxFqxT-wsJiVvW0UqGBpSHneaMK2P1ZCByUEemB2rdU-uDqpMuXlsn_?purpose=fullsize" width="309" height="193" alt="" class="position-left" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795694470923-xcfmcfhl3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Historia de Sevilla<br />Sevilla es una ciudad con una historia de más de 2.000 años. A lo largo del tiempo ha sido habitada por diferentes pueblos y civilizaciones.</p>\n<p>Romanos: fundaron la ciudad de Hispalis y construyeron edificios y caminos.<br />Musulmanes: dejaron una gran huella en la ciudad, con monumentos y construcciones como la Giralda.<br />Cristianos: conquistaron Sevilla en 1248 y construyeron nuevas iglesias y edificios.<br />Edad Moderna: Sevilla se convirtió en una ciudad muy importante para el comercio con América.<br />Actualmente, Sevilla conserva muchos monumentos históricos que muestran su pasado y su importancia cultural.                                     </p>\n<p style=\"text-align: justify;\"><img src=\"https://images.openai.com/static-rsc-4/-fC1ZYtSaoohQFu0nn8VsOKfaHELycmOnBTuUj9RBBPpp-r7PxcUFHjtXnNOiZKB_QdcFYiNZlNSNM4EW1XBlXk8JgW-yWqMyuTOn_6Mj_HjRiCaZB7yKq7Ypr6wEe4E5bBQEpUxqsahLg2zEj4HpFd15kNKE8r-meIwxlz0zAd21s4dzE0qOm128FtTRv-i?purpose=fullsize\" width=\"198\" height=\"210\" alt=\"\" />  <img src=\"https://images.openai.com/static-rsc-4/E7AMZudjHP82WesbfGUNQRrqhp4KAVmYjcDeRWOABMJphUqm179wSd-cGTObBKjSGjh66dU2p3WpiWze4q-rZ9v0FWOjsYS5Ih4XAqvym1iLel-gGa-d8yTlZsMgULejK4MlYX_TNxXWQLrBREeBZgdJ-Pp5ycXag9FAbVsBoRFAex9HUtixRc_RM8RqskzH?purpose=fullsize\" width=\"365\" height=\"155\" alt=\"\" style=\"vertical-align: bottom;\" />       <img src=\"https://images.openai.com/static-rsc-4/pENrD8s7n_zo7RHdZa3oN1q3UzTwRXygospz9FZiVytlhyq2DrUbBXhIUQywN9dq_tsog5qz7Pc6vc3_eNhRzmRRoFl_kYCtb_zspz6QHV221Do-fFUQwzu08LIEMNZ39mRz-7AZWWxFqxT-wsJiVvW0UqGBpSHneaMK2P1ZCByUEemB2rdU-uDqpMuXlsn_?purpose=fullsize\" width=\"309\" height=\"193\" alt=\"\" class=\"position-left\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwypk4jd-7l4o35okp</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName> MONUMENTOS MÁS IMPORTANTES</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value> MONUMENTOS MÁS IMPORTANTES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value> MONUMENTOS MÁS IMPORTANTES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwypk4jd-7l4o35okp</odePageId>
+      <odeBlockId>block-mwypknci-yajw6dvw8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwypk4jd-7l4o35okp</odePageId>
+          <odeBlockId>block-mwypknci-yajw6dvw8</odeBlockId>
+          <odeIdeviceId>idevice-1795767448624-xpddb2use</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Sevilla cuenta con monumentos muy conocidos que atraen a turistas de todo el mundo.</p>
+<p style="text-align: justify;">La Giralda: es uno de los símbolos de Sevilla. Antiguamente fue el minarete de una mezquita y actualmente forma parte de la Catedral. Desde arriba se pueden contemplar unas vistas preciosas de la ciudad.<br />La Catedral de Sevilla: es una de las catedrales góticas más grandes del mundo. En su interior se encuentra la tumba de Cristóbal Colón.<br />La Plaza de España: es uno de los lugares más bonitos de Sevilla. Fue construida para la Exposición Iberoamericana de 1929 y destaca por sus puentes, sus bancos de cerámica y su gran plaza semicircular.<br />El Real Alcázar: es un conjunto de palacios y jardines con una mezcla de estilos arquitectónicos. Es famoso por su decoración y su historia.                                                                       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvJ-63MmTNN1sxMZ30rqfz1SpnmrZ4X52Jp0kB29ofAhl1juh8ORW_RRQ&amp;s=10" width="333" height="187" alt="" /><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrde8zNo77HQUVbSxz2nQGokXxeqKGosQjBU_adiEKoAosmYUn2hWNjAFt&amp;s=10" alt="" width="326" height="183" /></p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfnuvOX-X9YHryQLIwUuWrPNR5EVwfHlJiexumGb9UYt0hRTm4o9PEQZZC&amp;s=10" width="332" height="221" alt="" /><img src="https://www.visitarsevilla.info/blog/wp-content/uploads/2016/02/dpp_1595-1.jpg" width="318" height="231" alt="" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795767448624-xpddb2use","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Sevilla cuenta con monumentos muy conocidos que atraen a turistas de todo el mundo.</p>\n<p style=\"text-align: justify;\">La Giralda: es uno de los símbolos de Sevilla. Antiguamente fue el minarete de una mezquita y actualmente forma parte de la Catedral. Desde arriba se pueden contemplar unas vistas preciosas de la ciudad.<br />La Catedral de Sevilla: es una de las catedrales góticas más grandes del mundo. En su interior se encuentra la tumba de Cristóbal Colón.<br />La Plaza de España: es uno de los lugares más bonitos de Sevilla. Fue construida para la Exposición Iberoamericana de 1929 y destaca por sus puentes, sus bancos de cerámica y su gran plaza semicircular.<br />El Real Alcázar: es un conjunto de palacios y jardines con una mezcla de estilos arquitectónicos. Es famoso por su decoración y su historia.                                                                       <img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvJ-63MmTNN1sxMZ30rqfz1SpnmrZ4X52Jp0kB29ofAhl1juh8ORW_RRQ&amp;s=10\" width=\"333\" height=\"187\" alt=\"\" /><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrde8zNo77HQUVbSxz2nQGokXxeqKGosQjBU_adiEKoAosmYUn2hWNjAFt&amp;s=10\" alt=\"\" width=\"326\" height=\"183\" /></p>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfnuvOX-X9YHryQLIwUuWrPNR5EVwfHlJiexumGb9UYt0hRTm4o9PEQZZC&amp;s=10\" width=\"332\" height=\"221\" alt=\"\" /><img src=\"https://www.visitarsevilla.info/blog/wp-content/uploads/2016/02/dpp_1595-1.jpg\" width=\"318\" height=\"231\" alt=\"\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwypvofo-1y8rl5di6</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName>GASTRONOMÍA TÍPICA</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GASTRONOMÍA TÍPICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GASTRONOMÍA TÍPICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwypvofo-1y8rl5di6</odePageId>
+      <odeBlockId>block-mwypvr1p-eagkmwamr</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwypvofo-1y8rl5di6</odePageId>
+          <odeBlockId>block-mwypvr1p-eagkmwamr</odeBlockId>
+          <odeIdeviceId>idevice-1795767966635-xuiwavfup</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La gastronomía sevillana es muy variada y está formada por platos tradicionales de Andalucía. Muchas de sus comidas se sirven en pequeñas raciones llamadas tapas.</p>
+<p>Algunos de los platos más conocidos son:</p>
+<p>Gazpacho: una sopa fría preparada con tomate, pepino, pimiento, ajo y aceite de oliva.<br />Salmorejo: una crema fría de tomate, pan, aceite y ajo, que suele servirse con huevo y jamón.<br />Pescado frito: pescado pequeño rebozado en harina y frito en aceite.<br />Montaditos: pequeños bocadillos con diferentes ingredientes.<br />Espinacas con garbanzos: un plato tradicional muy conocido en Sevilla.<br />La gastronomía es una parte muy importante de la cultura sevillana y una de las cosas que más disfrutan los visitantes.</p>
+<p><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/TapasenBarcelona.JPG/250px-TapasenBarcelona.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" width="299" height="208" alt="" /><img src="https://img.rtve.es/n/2094520/?w=1600" width="312" height="208" alt="" /></p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqYmMT9gxgJ9WE60-41QvmsWnryAATBt9ylszQoKD5UJmjrr64ljCeSW4L&amp;s=10" width="473" height="315" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795767966635-xuiwavfup","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La gastronomía sevillana es muy variada y está formada por platos tradicionales de Andalucía. Muchas de sus comidas se sirven en pequeñas raciones llamadas tapas.</p>\n<p>Algunos de los platos más conocidos son:</p>\n<p>Gazpacho: una sopa fría preparada con tomate, pepino, pimiento, ajo y aceite de oliva.<br />Salmorejo: una crema fría de tomate, pan, aceite y ajo, que suele servirse con huevo y jamón.<br />Pescado frito: pescado pequeño rebozado en harina y frito en aceite.<br />Montaditos: pequeños bocadillos con diferentes ingredientes.<br />Espinacas con garbanzos: un plato tradicional muy conocido en Sevilla.<br />La gastronomía es una parte muy importante de la cultura sevillana y una de las cosas que más disfrutan los visitantes.</p>\n<p><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/TapasenBarcelona.JPG/250px-TapasenBarcelona.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" width=\"299\" height=\"208\" alt=\"\" /><img src=\"https://img.rtve.es/n/2094520/?w=1600\" width=\"312\" height=\"208\" alt=\"\" /></p>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqYmMT9gxgJ9WE60-41QvmsWnryAATBt9ylszQoKD5UJmjrr64ljCeSW4L&amp;s=10\" width=\"473\" height=\"315\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwyq1ly2-7sr10s3yd</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName> FIESTAS Y TRADICIONES</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value> FIESTAS Y TRADICIONES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value> FIESTAS Y TRADICIONES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwyq1ly2-7sr10s3yd</odePageId>
+      <odeBlockId>block-mwyq1nnn-72tzddnb8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwyq1ly2-7sr10s3yd</odePageId>
+          <odeBlockId>block-mwyq1nnn-72tzddnb8</odeBlockId>
+          <odeIdeviceId>idevice-1795768242177-3e77vb2p4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Sevilla es una ciudad conocida por sus fiestas y tradiciones, que atraen a miles de personas cada año.</p>
+<p><strong>La Feria de Abril</strong></p>
+<p>Es una de las fiestas más famosas de Sevilla. Durante varios días, el recinto ferial se llena de casetas, música, baile y trajes de flamenca. También es tradicional montar en las atracciones y disfrutar de la comida típica.</p>
+<p><strong>La Semana Santa</strong></p>
+<p>Es una celebración religiosa muy importante. Durante estos días, diferentes hermandades recorren las calles con pasos que representan escenas de la pasión de Jesucristo. Las procesiones van acompañadas de música y nazarenos.</p>
+<p><strong>El flamenco</strong></p>
+<p>Es una expresión artística muy relacionada con Andalucía. Combina el cante, el baile y la guitarra, y tiene una gran importancia en la cultura sevillana.</p>
+<p><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Feria_de_Sevilla%2C_1961.jpg/250px-Feria_de_Sevilla%2C_1961.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" width="250" height="388" alt="" /><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/19495374488_797a980243_o_Semana_Santa_Armaos.jpg/250px-19495374488_797a980243_o_Semana_Santa_Armaos.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" width="252" height="188" alt="" /></p>
+<p><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sargent_John_Singer_Spanish_Dancer.jpg/250px-Sargent_John_Singer_Spanish_Dancer.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" width="250" height="357" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795768242177-3e77vb2p4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Sevilla es una ciudad conocida por sus fiestas y tradiciones, que atraen a miles de personas cada año.</p>\n<p><strong>La Feria de Abril</strong></p>\n<p>Es una de las fiestas más famosas de Sevilla. Durante varios días, el recinto ferial se llena de casetas, música, baile y trajes de flamenca. También es tradicional montar en las atracciones y disfrutar de la comida típica.</p>\n<p><strong>La Semana Santa</strong></p>\n<p>Es una celebración religiosa muy importante. Durante estos días, diferentes hermandades recorren las calles con pasos que representan escenas de la pasión de Jesucristo. Las procesiones van acompañadas de música y nazarenos.</p>\n<p><strong>El flamenco</strong></p>\n<p>Es una expresión artística muy relacionada con Andalucía. Combina el cante, el baile y la guitarra, y tiene una gran importancia en la cultura sevillana.</p>\n<p><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Feria_de_Sevilla%2C_1961.jpg/250px-Feria_de_Sevilla%2C_1961.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" width=\"250\" height=\"388\" alt=\"\" /><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/19495374488_797a980243_o_Semana_Santa_Armaos.jpg/250px-19495374488_797a980243_o_Semana_Santa_Armaos.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" width=\"252\" height=\"188\" alt=\"\" /></p>\n<p><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sargent_John_Singer_Spanish_Dancer.jpg/250px-Sargent_John_Singer_Spanish_Dancer.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" width=\"250\" height=\"357\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwyq670h-saydr23aa</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName>TURISMO Y LUGARES QUE VISITAR</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TURISMO Y LUGARES QUE VISITAR</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TURISMO Y LUGARES QUE VISITAR</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwyq670h-saydr23aa</odePageId>
+      <odeBlockId>block-mwyq6949-2oonplhg8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwyq670h-saydr23aa</odePageId>
+          <odeBlockId>block-mwyq6949-2oonplhg8</odeBlockId>
+          <odeIdeviceId>idevice-1795768456616-hnn7u6q47</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Sevilla tiene muchos lugares interesantes para visitar, además de sus monumentos más conocidos.</p>
+<p>Barrio de Santa Cruz: es uno de los barrios más bonitos de la ciudad. Tiene calles estrechas, plazas y casas tradicionales.<br />Triana: es un barrio situado al otro lado del río Guadalquivir. Es conocido por su cerámica, su historia y su relación con el flamenco.<br />Torre del Oro: es una antigua torre defensiva situada junto al río Guadalquivir.<br />Parque de María Luisa: es uno de los parques más conocidos de Sevilla y un lugar perfecto para pasear.<br />Las Setas de Sevilla: es una construcción moderna situada en el centro de la ciudad, desde donde se pueden contemplar unas vistas muy bonitas.<br />Sevilla es un destino ideal para conocer la historia, la cultura y la belleza de Andalucía.</p>
+<p><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QGWRG7IHVn1jLBhodyNYyT5Dlg6kd_y0m-A-bSsr3jHBk6Z7J4Rv26R34qUGKk4pSDd3iwRohDO0Ta20gwfVR6NOrKKirqFRLQKRhHt9EZ2WasYxx7oi7ANCd3jIwTlImgPm0=s680-w680-h510-rw" width="288" height="216" alt="" /><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUZXgLOAG4gkJjxbWcnYna8rzGtUX6wlZp-ft8947WCkdaIae5aVSMAiIaslXpQZR7ZFS8O79aUrcHM1cZQBh1jWFa-5gYRQhIWtWFY-fl6qKFHZEp_DK1o2Ul2p6KPNEuICiu=s680-w680-h510-rw" width="324" height="216" alt="" /></p>
+<p><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Torre_del_oro_laurels_Seville_Andalusia_Spain.jpg/250px-Torre_del_oro_laurels_Seville_Andalusia_Spain.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" width="250" height="376" alt="" /><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Setas_2022An006.jpg/250px-Setas_2022An006.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" width="424" height="283" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795768456616-hnn7u6q47","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Sevilla tiene muchos lugares interesantes para visitar, además de sus monumentos más conocidos.</p>\n<p>Barrio de Santa Cruz: es uno de los barrios más bonitos de la ciudad. Tiene calles estrechas, plazas y casas tradicionales.<br />Triana: es un barrio situado al otro lado del río Guadalquivir. Es conocido por su cerámica, su historia y su relación con el flamenco.<br />Torre del Oro: es una antigua torre defensiva situada junto al río Guadalquivir.<br />Parque de María Luisa: es uno de los parques más conocidos de Sevilla y un lugar perfecto para pasear.<br />Las Setas de Sevilla: es una construcción moderna situada en el centro de la ciudad, desde donde se pueden contemplar unas vistas muy bonitas.<br />Sevilla es un destino ideal para conocer la historia, la cultura y la belleza de Andalucía.</p>\n<p><img src=\"https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QGWRG7IHVn1jLBhodyNYyT5Dlg6kd_y0m-A-bSsr3jHBk6Z7J4Rv26R34qUGKk4pSDd3iwRohDO0Ta20gwfVR6NOrKKirqFRLQKRhHt9EZ2WasYxx7oi7ANCd3jIwTlImgPm0=s680-w680-h510-rw\" width=\"288\" height=\"216\" alt=\"\" /><img src=\"https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUZXgLOAG4gkJjxbWcnYna8rzGtUX6wlZp-ft8947WCkdaIae5aVSMAiIaslXpQZR7ZFS8O79aUrcHM1cZQBh1jWFa-5gYRQhIWtWFY-fl6qKFHZEp_DK1o2Ul2p6KPNEuICiu=s680-w680-h510-rw\" width=\"324\" height=\"216\" alt=\"\" /></p>\n<p><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Torre_del_oro_laurels_Seville_Andalusia_Spain.jpg/250px-Torre_del_oro_laurels_Seville_Andalusia_Spain.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" width=\"250\" height=\"376\" alt=\"\" /><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Setas_2022An006.jpg/250px-Setas_2022An006.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" width=\"424\" height=\"283\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwyqds4i-8maxi32ty</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName>TRANSPORTE Y CÓMO MOVERSE POR SEVILLA</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TRANSPORTE Y CÓMO MOVERSE POR SEVILLA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TRANSPORTE Y CÓMO MOVERSE POR SEVILLA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwyqds4i-8maxi32ty</odePageId>
+      <odeBlockId>block-mwyqdtyq-63icfuuog</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwyqds4i-8maxi32ty</odePageId>
+          <odeBlockId>block-mwyqdtyq-63icfuuog</odeBlockId>
+          <odeIdeviceId>idevice-1795768810225-041fjvlhm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Cómo desplazarse por Sevilla</strong></p>
+<p>Sevilla cuenta con diferentes medios de transporte que permiten recorrer la ciudad de forma cómoda.</p>
+<p><strong>Autobús</strong>: permite llegar a muchos barrios y zonas de la ciudad.<br /><strong>Metro: </strong>Sevilla tiene una línea de metro que conecta diferentes zonas.<br /><strong>Tranvía:</strong> circula por el centro y conecta lugares importantes.<br /><strong>Bicicleta: </strong>Sevilla cuenta con carriles bici y un servicio público de alquiler llamado Sevicio.<br /><strong>Tren</strong>: la estación de Santa Justa conecta Sevilla con otras ciudades españolas mediante trenes de alta velocidad y otros servicios.<br />Gracias a estos medios de transporte, los habitantes y turistas pueden desplazarse fácilmente por Sevilla.</p>
+<p><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/1006_Tussam_-_Flickr_-_antoniovera1.jpg/120px-1006_Tussam_-_Flickr_-_antoniovera1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=gallery&amp;utm_content=thumbnail" width="157" height="118" alt="" /><img src="https://visitasevilla.es/wp-content/uploads/2025/06/Sevilla-Estacion-Santa-Justa.jpg" width="170" height="113" alt="" /><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Rame_Tramway_S%C3%A9ville_Calle_San_Fernando_-_S%C3%A9ville_%28ES61%29_-_2023-04-25_-_1.jpg/960px-Rame_Tramway_S%C3%A9ville_Calle_San_Fernando_-_S%C3%A9ville_%28ES61%29_-_2023-04-25_-_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="158" height="119" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795768810225-041fjvlhm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Cómo desplazarse por Sevilla</strong></p>\n<p>Sevilla cuenta con diferentes medios de transporte que permiten recorrer la ciudad de forma cómoda.</p>\n<p><strong>Autobús</strong>: permite llegar a muchos barrios y zonas de la ciudad.<br /><strong>Metro: </strong>Sevilla tiene una línea de metro que conecta diferentes zonas.<br /><strong>Tranvía:</strong> circula por el centro y conecta lugares importantes.<br /><strong>Bicicleta: </strong>Sevilla cuenta con carriles bici y un servicio público de alquiler llamado Sevicio.<br /><strong>Tren</strong>: la estación de Santa Justa conecta Sevilla con otras ciudades españolas mediante trenes de alta velocidad y otros servicios.<br />Gracias a estos medios de transporte, los habitantes y turistas pueden desplazarse fácilmente por Sevilla.</p>\n<p><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/1006_Tussam_-_Flickr_-_antoniovera1.jpg/120px-1006_Tussam_-_Flickr_-_antoniovera1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=gallery&amp;utm_content=thumbnail\" width=\"157\" height=\"118\" alt=\"\" /><img src=\"https://visitasevilla.es/wp-content/uploads/2025/06/Sevilla-Estacion-Santa-Justa.jpg\" width=\"170\" height=\"113\" alt=\"\" /><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Rame_Tramway_S%C3%A9ville_Calle_San_Fernando_-_S%C3%A9ville_%28ES61%29_-_2023-04-25_-_1.jpg/960px-Rame_Tramway_S%C3%A9ville_Calle_San_Fernando_-_S%C3%A9ville_%28ES61%29_-_2023-04-25_-_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail\" width=\"158\" height=\"119\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwyqikb9-8j8lzb8u8</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName>CURIOSIDADES DE SEVILLA</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURIOSIDADES DE SEVILLA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURIOSIDADES DE SEVILLA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwyqikb9-8j8lzb8u8</odePageId>
+      <odeBlockId>block-mwyqimd9-ile5srtth</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwyqikb9-8j8lzb8u8</odePageId>
+          <odeBlockId>block-mwyqimd9-ile5srtth</odeBlockId>
+          <odeIdeviceId>idevice-1795769033660-62s7g9jkf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Datos interesantes que quizás no conocías</strong></p>
+<p>Sevilla es una ciudad con muchas curiosidades y características especiales.</p>
+<p><strong>La Giralda</strong> mide aproximadamente 104 metros de altura.<br /><strong>La Plaza de España</strong> se construyó para la Exposición Iberoamericana de 1929.<br />Sevilla está<strong> atravesada por el río Guadalquivir, </strong>uno de los ríos más importantes de Andalucía.<br />La Catedral de Sevilla es una de las catedrales góticas más grandes del mundo.<br /><strong>El Real Alcázar ha sido escenario de películas y series</strong>, como Juego de Tronos.<br />Sevilla es conocida como <strong>una de las ciudades más calurosas de España durante el verano.</strong><br />Sevilla<strong> es una ciudad que combina historia, modernidad y tradiciones,</strong> por eso es uno de los destinos turísticos más importantes de Andalucía.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795769033660-62s7g9jkf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Datos interesantes que quizás no conocías</strong></p>\n<p>Sevilla es una ciudad con muchas curiosidades y características especiales.</p>\n<p><strong>La Giralda</strong> mide aproximadamente 104 metros de altura.<br /><strong>La Plaza de España</strong> se construyó para la Exposición Iberoamericana de 1929.<br />Sevilla está<strong> atravesada por el río Guadalquivir, </strong>uno de los ríos más importantes de Andalucía.<br />La Catedral de Sevilla es una de las catedrales góticas más grandes del mundo.<br /><strong>El Real Alcázar ha sido escenario de películas y series</strong>, como Juego de Tronos.<br />Sevilla es conocida como <strong>una de las ciudades más calurosas de España durante el verano.</strong><br />Sevilla<strong> es una ciudad que combina historia, modernidad y tradiciones,</strong> por eso es uno de los destinos turísticos más importantes de Andalucía.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwyqmfbw-l8o1uuld4</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName>RESTAURANTES MÁS FAMOSOS DE SEVILLA</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RESTAURANTES MÁS FAMOSOS DE SEVILLA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RESTAURANTES MÁS FAMOSOS DE SEVILLA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>RESTAURANTES MÁS FAMOSOS DE SEVILLA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwyqmfbw-l8o1uuld4</odePageId>
+      <odeBlockId>block-mwyqnh25-2lz5lir38</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwyqmfbw-l8o1uuld4</odePageId>
+          <odeBlockId>block-mwyqnh25-2lz5lir38</odeBlockId>
+          <odeIdeviceId>idevice-1795769260060-anlajmdl7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La gastronomía sevillana</p>
+<p>Sevilla cuenta con muchos restaurantes y bares donde se pueden probar platos típicos de Andalucía. Algunos son conocidos por sus tapas tradicionales y otros por su cocina más moderna.</p>
+<p>1. El Rinconcillo</p>
+<p>Es uno de los bares más antiguos de Sevilla, fundado en 1670. Es famoso por sus tapas tradicionales, especialmente las espinacas con garbanzos.</p>
+<p>2. Espacio Eslava</p>
+<p>Es un restaurante muy conocido por sus tapas creativas y sus platos originales. Uno de sus platos más famosos son las costillas con miel.</p>
+<p>3. Bodeguita Romero</p>
+<p>Es famosa por sus tapas tradicionales y por su conocido montadito de pringá, uno de los más populares de la ciudad.</p>
+<p>4.Abantal</p>
+<p>Es un restaurante de alta cocina que combina la gastronomía andaluza con técnicas modernas. Cuenta con una estrella Michelin.</p>
+<p>5. Cañabota</p>
+<p>Es un restaurante especializado en pescados y mariscos. Destaca por la calidad de sus productos y su cocina moderna.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795769260060-anlajmdl7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La gastronomía sevillana</p>\n<p>Sevilla cuenta con muchos restaurantes y bares donde se pueden probar platos típicos de Andalucía. Algunos son conocidos por sus tapas tradicionales y otros por su cocina más moderna.</p>\n<p>1. El Rinconcillo</p>\n<p>Es uno de los bares más antiguos de Sevilla, fundado en 1670. Es famoso por sus tapas tradicionales, especialmente las espinacas con garbanzos.</p>\n<p>2. Espacio Eslava</p>\n<p>Es un restaurante muy conocido por sus tapas creativas y sus platos originales. Uno de sus platos más famosos son las costillas con miel.</p>\n<p>3. Bodeguita Romero</p>\n<p>Es famosa por sus tapas tradicionales y por su conocido montadito de pringá, uno de los más populares de la ciudad.</p>\n<p>4.Abantal</p>\n<p>Es un restaurante de alta cocina que combina la gastronomía andaluza con técnicas modernas. Cuenta con una estrella Michelin.</p>\n<p>5. Cañabota</p>\n<p>Es un restaurante especializado en pescados y mariscos. Destaca por la calidad de sus productos y su cocina moderna.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwyqq64s-gql62s4yk</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName>DEPORTES Y EQUIPOS DE SEVILLA</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DEPORTES Y EQUIPOS DE SEVILLA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DEPORTES Y EQUIPOS DE SEVILLA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwyqq64s-gql62s4yk</odePageId>
+      <odeBlockId>block-mwyqq6y4-r15tghrv8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwyqq64s-gql62s4yk</odePageId>
+          <odeBlockId>block-mwyqq6y4-r15tghrv8</odeBlockId>
+          <odeIdeviceId>idevice-1795769386923-3tjx8ilw3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><em>La pasión por el deporte en Sevilla</em></strong></p>
+<p>Sevilla es una ciudad donde el deporte tiene mucha importancia. El fútbol es uno de los deportes más populares y cuenta con dos equipos muy conocidos: el Sevilla Fútbol Club y el Real Betis Balompié.</p>
+<p><strong>1. Sevilla Fútbol Club</strong></p>
+<p>Es uno de los equipos más importantes de Andalucía. Fue fundado en 1890 y juega sus partidos en el estadio Ramón Sánchez-Pizjuán. Es especialmente conocido por sus títulos europeos.</p>
+<p><strong>2. Real Betis Balompié</strong></p>
+<p>Es otro de los grandes equipos de la ciudad. Fue fundado en 1907 y juega en el estadio Benito Villamarín. Sus aficionados son conocidos por su gran pasión.</p>
+<p>3. El derbi sevillano</p>
+<p>Es el partido que enfrenta al Sevilla FC y al Real Betis. Es uno de los encuentros más emocionantes del fútbol español y provoca mucha expectación en la ciudad.</p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB_2CnaxIQkgSqO4C9s7Ga5_vTvoyteFsbFaS9qo6nwQ&amp;s=10" width="287" height="236" alt="" />       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_1Nndufsz4svel_D5biWWiaf3-XSIRP4q3qKpmx1iOw&amp;s" width="225" height="225" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795769386923-3tjx8ilw3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><em>La pasión por el deporte en Sevilla</em></strong></p>\n<p>Sevilla es una ciudad donde el deporte tiene mucha importancia. El fútbol es uno de los deportes más populares y cuenta con dos equipos muy conocidos: el Sevilla Fútbol Club y el Real Betis Balompié.</p>\n<p><strong>1. Sevilla Fútbol Club</strong></p>\n<p>Es uno de los equipos más importantes de Andalucía. Fue fundado en 1890 y juega sus partidos en el estadio Ramón Sánchez-Pizjuán. Es especialmente conocido por sus títulos europeos.</p>\n<p><strong>2. Real Betis Balompié</strong></p>\n<p>Es otro de los grandes equipos de la ciudad. Fue fundado en 1907 y juega en el estadio Benito Villamarín. Sus aficionados son conocidos por su gran pasión.</p>\n<p>3. El derbi sevillano</p>\n<p>Es el partido que enfrenta al Sevilla FC y al Real Betis. Es uno de los encuentros más emocionantes del fútbol español y provoca mucha expectación en la ciudad.</p>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB_2CnaxIQkgSqO4C9s7Ga5_vTvoyteFsbFaS9qo6nwQ&amp;s=10\" width=\"287\" height=\"236\" alt=\"\" />       <img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_1Nndufsz4svel_D5biWWiaf3-XSIRP4q3qKpmx1iOw&amp;s\" width=\"225\" height=\"225\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwyqrgoz-khq8bi768</odePageId>
+  <odeParentPageId>c380f0ac-acdc-4730-950d-29a8c1755464</odeParentPageId>
+  <pageName>DESCUBRE SEVILLA EN VÍDEO</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCUBRE SEVILLA EN VÍDEO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCUBRE SEVILLA EN VÍDEO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwyqrgoz-khq8bi768</odePageId>
+      <odeBlockId>block-mwyqrwvg-yf9527upu</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwyqrgoz-khq8bi768</odePageId>
+          <odeBlockId>block-mwyqrwvg-yf9527upu</odeBlockId>
+          <odeIdeviceId>idevice-1795769467179-36e85lgzq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><em>Conoce Sevilla de una forma diferente</em></strong></p>
+<p>Sevilla es una ciudad llena de historia, cultura y tradición. A través de este vídeo podremos conocer algunos de sus lugares más importantes y descubrir por qué es una de las ciudades más bonitas y visitadas de España.</p>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/vyqeMGTz0oc" allowfullscreen="allowfullscreen"></iframe></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795769467179-36e85lgzq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><em>Conoce Sevilla de una forma diferente</em></strong></p>\n<p>Sevilla es una ciudad llena de historia, cultura y tradición. A través de este vídeo podremos conocer algunos de sus lugares más importantes y descubrir por qué es una de las ciudades más bonitas y visitadas de España.</p>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/vyqeMGTz0oc\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
